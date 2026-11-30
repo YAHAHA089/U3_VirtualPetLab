@@ -1,0 +1,14 @@
+
+//package U3_AllCode.WS8;
+//
+//public class APLineTester {
+//    public static void main(String[] args) {
+//        APLine line1 = new APLine(5, 4, -17);
+//        System.out.println(line1.isOnLine(5, -2));
+//        System.out.println(line1.isOnLine(0, 0));
+//        APLine line2 = new APLine(-25, 40, 30);
+//        System.out.println(line2.isOnLine(5, -2));
+//
+//
+//    }
+//}
